@@ -1,0 +1,50 @@
+# Daily progress report
+
+**Date:** 2026-12-16
+
+**Project:** Baffy's Computer Solutions website redevelopment
+**Latest published source commit:** `b023b2e` — `Rebuild BCS website frontend` (pushed to `main`)
+
+## Completed today
+
+- Replaced the legacy static-site entry point with a responsive React, TypeScript and Vite frontend.
+- Added the home, about, solutions, systems and software, training and consultancy, cybersecurity, IT support, industries, projects, insights, contact, privacy, terms and not-found pages.
+- Added a shared Tailwind brand palette and class-based light/dark theme. The theme follows the device preference initially, can be changed from the navigation and remembers the selection in browser storage.
+- Increased normal copy to 16px and supporting text to at least 13px for readability in both themes.
+- Added ten project listings from the supplied portfolio and accessible public repository descriptions. Public versus private/development status is called out; unverified client metrics and testimonials were not invented.
+- Added the confirmed contact details: `baffy.bcs@gmail.com` and `+266 6321 0786`, with email, telephone and WhatsApp links.
+- Preserved the existing Google Search Console verification token; corrected the canonical domain, page titles/descriptions, sitemap, robots rules and organization structured data. Removed the old unverified address/business claims and did not add analytics tracking.
+- Added Vercel SPA routing, legacy page redirects, security headers, a GitHub Actions build workflow and security/deployment notes.
+- Committed and pushed the frontend to the original GitHub repository's `main` branch. The supplied blueprint file remains local and was not committed.
+
+## Verification log
+
+| Check | Result |
+|---|---|
+| `npm run build` | Passed: TypeScript check and Vite production build |
+| `npm audit` | Passed: 0 known vulnerabilities |
+| Dependency advisory scan | Initial scan found 4 React Router advisories; upgraded `react-router-dom` from 6.30.6 to 7.18.7; final scan reported no known issues for the scanned direct dependencies |
+| Browser route check | Passed: all 13 site routes and the 404 route rendered a page title and heading |
+| Project filters | Passed: security filter displayed only its 3 matching project cards |
+| Contact form preview | Passed: required fields validated and the form explicitly confirmed that details were not sent or saved |
+| Theme and navigation | Passed: dark/light toggle worked, persisted across routes, and mobile navigation opened accessibly |
+| `git diff --check` and deployment JSON | Passed before publishing |
+
+## Current limitations and follow-up
+
+1. The contact form is a frontend preview and intentionally does not transmit or store enquiries. Configure a reviewed server-side handler before accepting form submissions.
+2. No Render backend, Supabase database/storage, Firebase Auth or Firestore is connected. Define specific data, access, retention and privacy requirements before adding them.
+3. Confirm final company copy, project links/statuses, service availability, legal text and production domain. Some portfolio repositories were not accessible through the available GitHub connection; their private contents were not assumed.
+4. Verify that Vercel is connected to this repository and confirm its production deployment, custom domain, HTTPS and headers. A successful Git push alone does not confirm Vercel deployment.
+5. Continue a production accessibility, contrast, keyboard and small-screen review before launch.
+
+## Security note
+
+The frontend includes browser-side safeguards and deployment headers, but it does not claim complete OWASP Top 10 compliance. Authentication, authorization, server-side validation, abuse protection, data storage, audit logging, monitoring and recovery controls remain out of scope until the backend is designed. See [SECURITY.md](./SECURITY.md).
+
+## Logs summary
+
+- Dependency install completed and generated a lockfile; no credentials were added.
+- The first advisory scan identified the installed React Router 6 release. The patched React Router 7 release built successfully; npm audit and the follow-up advisory scan were clean.
+- Local Vite preview returned HTTP 200. Browser navigation, project filtering, contact-form non-submission and theme persistence were exercised.
+- No production deployment result or Vercel account access was available in this session.

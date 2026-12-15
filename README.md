@@ -22,6 +22,7 @@ Create a production build with `npm run build` and preview it locally with `npm 
 - `public/` holds the supplied brand and media assets plus the sitemap and crawler rules.
 - `vercel.json` configures the Vite build, SPA routes, legacy URL redirects and basic security headers.
 - `docs/SECURITY.md` records the frontend security controls and the OWASP-related work that requires a backend or operational setup.
+- `docs/DAILY_REPORT.md` records completed work, validation logs and next steps; append a dated update as work continues.
 
 ## Content and trust
 
