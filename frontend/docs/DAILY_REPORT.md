@@ -4,7 +4,7 @@
 
 **Project:** Baffy's Computer Solutions website redevelopment
 **Latest GitHub source commit:** `80e9391` - `Add HR and workforce systems catalogue` (pushed to `main`)
-**Vercel production status:** Existing deployment `ETiNNmAtFzK96DgppVrXhx45a6MA` is Ready on commit `af88bf2`. The newer service-page and HR-catalogue commits are not live yet; production still serves the earlier asset bundle.
+**Vercel production status:** Ready on commit `e107bc5` (deployment `DHEdY1YjWVx9jnU7gcZD6J76YKNr`). The HR catalogue page and PDF are live on `https://baffy.vercel.app/`.
 
 ## Completed today
 
@@ -23,6 +23,7 @@
 - Added `/solutions/hr-workforce-management` with all 67 catalogue options and indicative Lesotho Loti starting estimates, plus audience examples, custom features, modular delivery, implementation stages, governance considerations and pricing exclusions.
 - Published the supplied catalogue PDF at `frontend/public/documents/Custom_HR_and_Workforce_Management_Systems_Catalogue.pdf`, linked it from the new page, added sitemap metadata and links from Solutions and the site footer. The original PDF is linked unchanged; current website enquiry links use the BCS company contacts.
 - Pushed commits `9031e56` (service pages) and `80e9391` (HR catalogue and PDF) to the organisation repository's `main` branch.
+- Manually deployed pushed commit `e107bc5` to Vercel Production as deployment `DHEdY1YjWVx9jnU7gcZD6J76YKNr` and verified the live HR page and original PDF.
 
 ## Verification log
 
@@ -36,14 +37,14 @@
 | Contact form preview | Passed: required fields validated and the form explicitly confirmed that details were not sent or saved |
 | Theme and navigation | Passed: dark/light toggle worked, persisted across routes, and mobile navigation opened accessibly |
 | `git diff --check` and deployment JSON | Passed before publishing |
-| Vercel Production deployment | Ready for commit `af88bf2` after manually creating the deployment in the Vercel dashboard |
+| Vercel Production deployment | Ready for commit `e107bc5` as deployment `DHEdY1YjWVx9jnU7gcZD6J76YKNr` |
 | Public deep links | `/projects` and `/contact` render the React app when opened directly |
 | Paragraph readability | Browser computed style on `/projects` confirms 18px paragraph text |
 | Latest `npm run build` | Passed after the service-page and HR-catalogue changes |
 | HR catalogue browser check | Passed: 67 systems in 10 categories, 18px system text and no horizontal overflow at 390px |
 | Catalogue PDF | Local response returned HTTP 200, `application/pdf`, 306606 bytes |
 | Dark/light theme | Passed: catalogue background and theme tokens updated when toggled |
-| Latest production check | Not deployed: production still serves `index-BjR8DiYE.js` and `index-D-xbZ7R3.css`; the PDF URL currently falls back to the SPA HTML |
+| Latest production check | Passed: new app assets are served, the HR catalogue renders all 67 systems in 10 categories, and the PDF returns HTTP 200 as `application/pdf` (306606 bytes) |
 
 ## Current limitations and follow-up
 
@@ -52,7 +53,6 @@
 3. Confirm final company copy, project links/statuses, service availability, legal text and production domain. Some portfolio repositories were not accessible through the available GitHub connection; their private contents were not assumed.
 4. Vercel project `baffy` now uses `frontend` as its Root Directory, and the organization repository is displayed as connected. A push did not automatically create a deployment; the latest commit was deployed manually. Verify automatic Git deployment triggers on a future push. Do not treat GitHub CI success as deployment confirmation.
 5. Continue a production accessibility, contrast, keyboard and small-screen review before launch.
-6. Deploy commit `80e9391` to Vercel Production and verify the HR catalogue route, PDF download, training page and cybersecurity page on the live site.
 
 ## Security note
 
@@ -70,4 +70,4 @@ The frontend includes browser-side safeguards and deployment headers, but it doe
 - Updated GitHub Actions to use the frontend lockfile and run install, typecheck and build in `frontend/`.
 - Set the Vercel Root Directory to `frontend`; after the push did not auto-deploy, manually created Production deployment `ETiNNmAtFzK96DgppVrXhx45a6MA` from commit `af88bf2`. Vercel showed it as Ready.
 - Opened production `/projects` and `/contact` directly in the browser. Both loaded the SPA instead of returning Vercel 404; the projects page paragraph computed font size was `18px`.
-- Local build passed after the service-page and catalogue work. Browser checks verified the embedded public profile, the full HR catalogue list and PDF response. Production still serves the previous bundle; the current deployment has not been started because the browser deployment client is unavailable.
+- Local build passed after the service-page and catalogue work. Production deployment `DHEdY1YjWVx9jnU7gcZD6J76YKNr` is Ready on `e107bc5`; live browser checks confirmed all 67 systems, all ten categories and the original PDF download.
