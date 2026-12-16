@@ -37,12 +37,12 @@ function PageMetadata() {
         description: "Plan practical websites, web applications, portals, databases and workflow improvements with Baffy's Computer Solutions.",
       },
       "/training-consultancy": {
-        title: "Training & Consultancy | Baffy's Computer Solutions",
-        description: "Explore digital skills training and technology consultancy for people, teams and organisations.",
+        title: "Digital Skills Training & Consultancy | Baffy's Computer Solutions",
+        description: "Explore practical digital-skills training, cybersecurity awareness and technology consultancy for teams and organisations in Lesotho.",
       },
       "/cybersecurity": {
-        title: "Cybersecurity | Baffy's Computer Solutions",
-        description: "Learn about responsible cybersecurity reviews, awareness and risk guidance. Assessments require written authorisation.",
+        title: "Website Penetration Testing & Cyber Awareness | Baffy's Computer Solutions",
+        description: "Learn about authorised website and web-application penetration testing, security reporting and practical cybersecurity awareness. Written permission is required.",
       },
       "/it-support": {
         title: "IT Support | Baffy's Computer Solutions",
