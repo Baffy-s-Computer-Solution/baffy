@@ -3084,3 +3084,9 @@ html.dark .split-section .body-lede,
 html.dark .consent-field {
   color: #c0cec5;
 }
+
+#main-content p,
+.footer-brand > p {
+  font-size: 18px;
+  line-height: 1.7;
+}

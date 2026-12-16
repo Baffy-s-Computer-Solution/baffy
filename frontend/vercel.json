@@ -12,7 +12,7 @@
     { "source": "/blog.html", "destination": "/insights", "permanent": true },
     { "source": "/contact.html", "destination": "/contact", "permanent": true }
   ],
-  "rewrites": [{ "source": "/(.*)", "destination": "/index.html" }],
+  "rewrites": [{ "source": "/(.*)", "destination": "/" }],
   "headers": [
     {
       "source": "/(.*)",
