@@ -3,8 +3,8 @@
 **Date:** 2026-12-16
 
 **Project:** Baffy's Computer Solutions website redevelopment
-**Latest GitHub source commit:** Frontend separation, readability improvements and Vercel route fix in progress.
-**Vercel production status:** Previous manual production deploy of `9375c80` is live at `https://baffy.vercel.app/`; direct `/projects` was returning a Vercel 404 and requires the corrected SPA fallback.
+**Latest GitHub source commit:** `af88bf2` — `Organize website frontend in dedicated directory` (pushed to `main`)
+**Vercel production status:** Ready on commit `af88bf2` (deployment `ETiNNmAtFzK96DgppVrXhx45a6MA`); public `/projects` and `/contact` routes verified.
 
 ## Completed today
 
@@ -31,14 +31,17 @@
 | Project filters | Passed: security filter displayed only its 3 matching project cards |
 | Contact form preview | Passed: required fields validated and the form explicitly confirmed that details were not sent or saved |
 | Theme and navigation | Passed: dark/light toggle worked, persisted across routes, and mobile navigation opened accessibly |
-| `git diff --check` and deployment JSON | To be rerun before publishing |
+| `git diff --check` and deployment JSON | Passed before publishing |
+| Vercel Production deployment | Ready for commit `af88bf2` after manually creating the deployment in the Vercel dashboard |
+| Public deep links | `/projects` and `/contact` render the React app when opened directly |
+| Paragraph readability | Browser computed style on `/projects` confirms 18px paragraph text |
 
 ## Current limitations and follow-up
 
 1. The contact form is a frontend preview and intentionally does not transmit or store enquiries. Configure a reviewed server-side handler before accepting form submissions.
 2. No Render backend, Supabase database/storage, Firebase Auth or Firestore is connected. Define specific data, access, retention and privacy requirements before adding them.
 3. Confirm final company copy, project links/statuses, service availability, legal text and production domain. Some portfolio repositories were not accessible through the available GitHub connection; their private contents were not assumed.
-4. Vercel project `baffy` must use `frontend` as its Root Directory after the repository reorganization. Confirm the GitHub App organization connection and verify a production deployment of the latest commit. Do not treat GitHub CI success as deployment confirmation.
+4. Vercel project `baffy` now uses `frontend` as its Root Directory, and the organization repository is displayed as connected. A push did not automatically create a deployment; the latest commit was deployed manually. Verify automatic Git deployment triggers on a future push. Do not treat GitHub CI success as deployment confirmation.
 5. Continue a production accessibility, contrast, keyboard and small-screen review before launch.
 
 ## Security note
@@ -55,3 +58,5 @@ The frontend includes browser-side safeguards and deployment headers, but it doe
 - Moved the app source (`src/`), static media (`public/`), build configuration, package manifests and app documentation into `frontend/`; retained repository CI and a root README/ignore file for future backend work. The supplied blueprint stays local and is excluded from commits.
 - Increased page paragraph text to 18px and confirmed `npm run build` succeeds from `frontend/` after the move.
 - Updated GitHub Actions to use the frontend lockfile and run install, typecheck and build in `frontend/`.
+- Set the Vercel Root Directory to `frontend`; after the push did not auto-deploy, manually created Production deployment `ETiNNmAtFzK96DgppVrXhx45a6MA` from commit `af88bf2`. Vercel showed it as Ready.
+- Opened production `/projects` and `/contact` directly in the browser. Both loaded the SPA instead of returning Vercel 404; the projects page paragraph computed font size was `18px`.
