@@ -3,7 +3,8 @@
 **Date:** 2026-12-16
 
 **Project:** Baffy's Computer Solutions website redevelopment
-**Latest published source commit:** `b023b2e` — `Rebuild BCS website frontend` (pushed to `main`)
+**Latest GitHub source commit:** `c8cebce` — `Add daily redevelopment report` (pushed to `main`)
+**Vercel production status:** Still serving the old site; latest visible production deployment uses `3380bcb`.
 
 ## Completed today
 
@@ -35,7 +36,7 @@
 1. The contact form is a frontend preview and intentionally does not transmit or store enquiries. Configure a reviewed server-side handler before accepting form submissions.
 2. No Render backend, Supabase database/storage, Firebase Auth or Firestore is connected. Define specific data, access, retention and privacy requirements before adding them.
 3. Confirm final company copy, project links/statuses, service availability, legal text and production domain. Some portfolio repositories were not accessible through the available GitHub connection; their private contents were not assumed.
-4. Verify that Vercel is connected to this repository and confirm its production deployment, custom domain, HTTPS and headers. A successful Git push alone does not confirm Vercel deployment.
+4. Vercel project `baffy` displays `Baffy-s-Computer-Solution/baffy` as its connected GitHub organization repository, but its latest visible production deployment is still old commit `3380bcb` on `main`; the current GitHub `main` commit is `c8cebce`. Verify the Vercel GitHub App's organization access/webhook and project build settings, then deploy the latest `main` commit. Do not treat GitHub CI success as deployment confirmation.
 5. Continue a production accessibility, contrast, keyboard and small-screen review before launch.
 
 ## Security note
@@ -47,4 +48,5 @@ The frontend includes browser-side safeguards and deployment headers, but it doe
 - Dependency install completed and generated a lockfile; no credentials were added.
 - The first advisory scan identified the installed React Router 6 release. The patched React Router 7 release built successfully; npm audit and the follow-up advisory scan were clean.
 - Local Vite preview returned HTTP 200. Browser navigation, project filtering, contact-form non-submission and theme persistence were exercised.
-- No production deployment result or Vercel account access was available in this session.
+- Inspected Vercel project `baffy`: Git settings display `Baffy-s-Computer-Solution/baffy` as connected. The visible production deployment is ready but references old commit `3380bcb`; the GitHub deployment record is dated 2025-11-11 and points to a generated Vercel URL.
+- The public `baffy.vercel.app` site still serves the legacy site. Local Vercel CLI and `VERCEL_TOKEN` are unavailable; deployment/build settings and the GitHub organization's Vercel App authorization still need verification. No deployment of `c8cebce` has been confirmed.
