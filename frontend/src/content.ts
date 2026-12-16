@@ -296,6 +296,7 @@ export const serviceDetails = {
     services: [
       "Business websites and web applications",
       "Portals and internal digital platforms",
+      "HR, workforce and employee management systems",
       "Database and information system planning",
       "Workflow automation and process improvement",
       "Requirements discovery and technical planning",

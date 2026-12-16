@@ -3,6 +3,7 @@ import { Route, Routes, useLocation } from "react-router-dom";
 import SiteLayout from "./components/SiteLayout";
 import HomePage from "./pages/HomePage";
 import { AboutPage, ContactPage, IndustriesPage, InsightsPage, NotFoundPage, PrivacyPage, ProjectsPage, TermsPage } from "./pages/GeneralPages";
+import HrWorkforceSystemsPage from "./pages/HrWorkforceSystemsPage";
 import { ServicePage, SolutionsPage } from "./pages/ServicePages";
 
 function ScrollToTop() {
@@ -35,6 +36,10 @@ function PageMetadata() {
       "/solutions/systems-software": {
         title: "Systems & Software | Baffy's Computer Solutions",
         description: "Plan practical websites, web applications, portals, databases and workflow improvements with Baffy's Computer Solutions.",
+      },
+      "/solutions/hr-workforce-management": {
+        title: "Custom HR & Workforce Management Systems | Baffy's Computer Solutions",
+        description: "Explore 67 custom HR, employee and workforce management system options, indicative Lesotho Loti starting estimates, delivery stages and security considerations.",
       },
       "/training-consultancy": {
         title: "Digital Skills Training & Consultancy | Baffy's Computer Solutions",
@@ -102,6 +107,7 @@ export default function App() {
           <Route element={<AboutPage />} path="about" />
           <Route element={<SolutionsPage />} path="solutions" />
           <Route element={<ServicePage service="systems" />} path="solutions/systems-software" />
+          <Route element={<HrWorkforceSystemsPage />} path="solutions/hr-workforce-management" />
           <Route element={<ServicePage service="training" />} path="training-consultancy" />
           <Route element={<ServicePage service="cybersecurity" />} path="cybersecurity" />
           <Route element={<ServicePage service="support" />} path="it-support" />

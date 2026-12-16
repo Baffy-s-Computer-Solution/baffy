@@ -111,6 +111,7 @@ function SiteFooter() {
           <h2>Explore</h2>
           <Link to="/about">About BCS</Link>
           <Link to="/solutions">Digital solutions</Link>
+          <Link to="/solutions/hr-workforce-management">HR & workforce systems</Link>
           <Link to="/training-consultancy">Training & consultancy</Link>
           <Link to="/cybersecurity">Cybersecurity</Link>
         </div>

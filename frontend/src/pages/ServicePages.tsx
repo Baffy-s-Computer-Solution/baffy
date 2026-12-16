@@ -329,6 +329,9 @@ export function ServicePage({ service }: { service: ServiceKey }) {
         <div className="container related-links">
           <div><span className="eyebrow">Explore more</span><h2>Connected expertise.</h2></div>
           <Link to="/solutions">Digital solutions <ArrowUpRight size={16} /></Link>
+          {service === "systems" && (
+            <Link to="/solutions/hr-workforce-management">HR & workforce systems catalogue <ArrowUpRight size={16} /></Link>
+          )}
           <Link to="/training-consultancy">Training & consultancy <ArrowUpRight size={16} /></Link>
           <Link to="/cybersecurity">Cybersecurity <ArrowUpRight size={16} /></Link>
         </div>
@@ -368,6 +371,11 @@ export function SolutionsPage() {
                 </Link>
               );
             })}
+          </div>
+          <div className="supporting-callout hr-systems-callout">
+            <div><span className="eyebrow">Custom systems</span><h3>HR & workforce management</h3></div>
+            <p>Explore 67 modular HR system ideas, indicative Lesotho Loti starting estimates and the questions to resolve before implementation.</p>
+            <Link className="text-link" to="/solutions/hr-workforce-management">View the catalogue <ArrowRight size={16} /></Link>
           </div>
           <div className="supporting-callout">
             <div><span className="eyebrow">Also available</span><h3>Supporting IT services</h3></div>
